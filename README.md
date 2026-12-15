@@ -12,11 +12,11 @@ Scan this QR code on an Android device to download the current release:
 
 Current release:
 
-- Version: 8.00022 RL
-- Version code: 800021
+- Version: 8.00053 RL
+- Version code: 800053
 - Package: `com.agis.android.apps.lifering`
 - Minimum Android version: Android 11 (API 30)
-- APK SHA-256: `22217e369e1624e4c66dbcc99ebe6d8dda42d0dfe12eac9f9569b929edec2024`
+- APK SHA-256: `fb6750dfcbc1db554251ef41f12be63739a7acebb8a65e7e507b5860471e011a`
 
 ### Installation
 
